@@ -3,14 +3,14 @@
   "name": "Attention-First UI/UX Base Tokens (80% Portable Core) - light theme only",
   "version": "1.1.0",
   "philosophy": {
-    "split": "80% consistent cognitive-ergonomic base / 20% domain-and-audience-specific expression",
+    "split": "80% consistent reusable base / 20% domain-and-audience-specific expression",
     "principles": [
       "Clean Arrival: zero pre-expanded walls of detail",
       "Spotlight-and-Dim: unselected siblings recede to 0.38 opacity when one step is focused",
       "Three-Level Progressive Disclosure: Calm Canvas -> Inline Reveal -> Slide-Over Drawer",
       "Role-Based Apertures with Clean Vocabulary: Executive | Architect | Operator | Developer - never leak build/test/authoring jargon into executive views",
-      "Bespoke Visual Metaphor: craft an abstract or domain-native hero emblem unique to the subject; never recycle another app's metaphor",
-      "Epistemic Honesty Chrome: whisper-quiet provenance, scope, and verification boundaries tailored to the active aperture"
+      "Custom Visual Metaphor: draw an abstract or domain-native hero emblem unique to the subject; never recycle another app's metaphor",
+      "Honest Provenance Chrome: quiet scope, date, and verification boundaries tailored to the active aperture"
     ]
   },
   "base_80_pct": {

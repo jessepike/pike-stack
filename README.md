@@ -1,29 +1,58 @@
 # pike-stack
 
-Agent skills I use every day, cleaned up so anyone can drop them into Claude Code, Codex, or any agent harness that reads `SKILL.md` files.
+Three portable agent skills for Claude Code, Codex, and any harness that loads `SKILL.md` files. No runtime dependencies, no build step, and no MCP servers required.
 
-## Skills
+Most agent workflows break in the same three places: interfaces come out looking like generic dark-mode dashboards, agents drift off-goal or invent requirements mid-build, and live design discussions drown in hedged walls of text. Each skill here targets one of those failure modes directly.
 
-| Skill | Say | What it does |
+## Included skills
+
+| Skill | Trigger phrases | What it does |
 | --- | --- | --- |
-| `attention-first-uiux` | "attention-first", "build a page", "dashboard" | Light-theme, attention-first design system (80% portable CSS/token base, 20% project accent layer) built for calm arrival, spotlight-and-dim focus, three-level progressive disclosure, and role-based views. |
-| `intent-alignment` | "intent alignment", "governing intent" | Establishes, checks, or reconciles a compact `intent.md` before planning or building, with explicit human acceptance and AI readiness gates so agents stop drifting or inventing scope. |
-| `thinking-partner` | "thinking partner", "architecture mode", "critic mode" | Direct collaborative reasoning mode: answer first, commit to one recommendation, write in plain full sentences, and stay easy to interrupt across five work modes (`architecture`, `builder`, `executive`, `brainstorm`, `critic`). |
+| [`attention-first-uiux`](skills/attention-first-uiux/SKILL.md) | "attention-first", "build a page", "dashboard" | Light-theme UI/UX system split into an 80% reusable CSS/token base and a 20% project accent layer. Enforces calm initial screens, spotlight-and-dim focus, three-level progressive disclosure, and role-specific views. |
+| [`intent-alignment`](skills/intent-alignment/SKILL.md) | "intent alignment", "governing intent" | Establishes, checks, or reconciles a compact `intent.md` before planning or coding. Separates outcomes from solutions and requires explicit human acceptance plus an independent AI readiness check before work begins. |
+| [`thinking-partner`](skills/thinking-partner/SKILL.md) | "thinking partner", "architecture mode", "critic mode" | Direct collaborative reasoning mode. Puts the conclusion first, commits to one recommendation instead of listing balanced options, writes in plain full sentences, and supports five work modes (`architecture`, `builder`, `executive`, `brainstorm`, `critic`). |
+
+## Repository layout
+
+```text
+skills/
+  attention-first-uiux/
+    SKILL.md
+    assets/attention-first-base.css
+    assets/design-tokens.json
+    references/principles.md
+  intent-alignment/
+    SKILL.md
+    agents/openai.yaml
+    assets/governing-intent-template.md
+  thinking-partner/
+    SKILL.md
+```
 
 ## Install
 
+Clone the repo and copy all three skills (or whichever ones you want) into your harness skills directory:
+
 ```bash
-git clone https://github.com/jessepike/pike-stack
-cp -R pike-stack/skills/* ~/.claude/skills/   # Claude Code
-cp -R pike-stack/skills/* ~/.codex/skills/    # Codex
-cp -R pike-stack/skills/* ~/.agents/skills/   # Antigravity / shared agent skills
+git clone https://github.com/jessepike/pike-stack.git
+
+# Claude Code
+cp -R pike-stack/skills/* ~/.claude/skills/
+
+# Codex
+cp -R pike-stack/skills/* ~/.codex/skills/
+
+# Shared / Antigravity skills directory
+cp -R pike-stack/skills/* ~/.agents/skills/
 ```
 
-Or copy only the skill folders you want. Each skill is self-contained and has no runtime dependencies.
+## Customizing without merge pain
 
-## Make them yours
+Keep these files as a clean baseline and put personal preferences in your own global `CLAUDE.md` or `AGENTS.md`. For `attention-first-uiux`, leave `attention-first-base.css` untouched and override only the project accent tokens (`--accent`, `--accent-hover`, `--accent-soft`, `--accent-border`, `--hero-bg`) in a small `:root` block inside each project.
 
-Treat these as starting points. Keep your personal writing voice or project-specific defaults in your own `CLAUDE.md` or `AGENTS.md`, and keep the 20% visual overrides for `attention-first-uiux` inside each project's CSS so you can pull updates cleanly.
+## Feedback
+
+Take what helps and edit the rest to fit how you work. If one of these breaks down on a real project or you spot a tighter pattern, open an issue or send a PR.
 
 ## License
 

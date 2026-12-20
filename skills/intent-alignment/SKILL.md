@@ -30,7 +30,7 @@ path, a version number, or a commit. That is state the filesystem and Git alread
 1. **Resolve the conventional intent path.** A project's current accepted Governing
    Intent lives at `intent.md` in the repository root, with `docs/intent.md` as the
    supported alternate. Check the root path first, then the alternate. If the project
-   has an `AGENTS.md`, its orientation sequence names the path authoritatively — read
+   has an `AGENTS.md`, its orientation sequence names the path authoritatively; read
    that rather than guessing.
 2. **Read the artifact completely** before asking questions or proposing changes.
 3. **Resolve its identity yourself.** Git is the version record. Use
@@ -39,7 +39,7 @@ path, a version number, or a commit. That is state the filesystem and Git alread
    Cite that identity when you state which version governs.
 4. **Say what you found**, in one line: the path, the commit, the date, and whether
    the file is dirty. If the artifact holds a North Star rather than a Governing
-   Intent, say so — they are different things that share a home.
+   Intent, say so, because they are different things that share a home.
 5. **Only ask if discovery genuinely fails.** If no intent artifact exists, say that
    plainly and proceed in Establish mode. Ask the user for a location only when a
    project is laid out unconventionally and search has not found it.
@@ -55,9 +55,9 @@ to pick a mode.
 | An accepted Governing Intent, and this is a fresh session, a parallel session, or a new agent picking up existing work | **Handoff check** | The artifact exists; the question is whether it can be acted on without invention. |
 | Downstream evidence, results, or work that conflicts with the accepted intent | **Reconcile** | Accepted intent is being challenged and must not be edited silently. |
 
-1. **Establish** — create Governing Intent for a new or insufficiently defined effort.
-2. **Reconcile** — evaluate evidence or learning that may require a new intent version.
-3. **Handoff check** — determine whether a fresh agent can reliably continue from an existing artifact.
+1. **Establish:** create Governing Intent for a new or insufficiently defined effort.
+2. **Reconcile:** evaluate evidence or learning that may require a new intent version.
+3. **Handoff check:** determine whether a fresh agent can reliably continue from an existing artifact.
 
 If the signals are genuinely mixed, prefer the mode that preserves the most: Reconcile
 over Handoff check, and Handoff check over Establish. Establishing a new intent when an
@@ -71,9 +71,9 @@ that surfaces a real conflict becomes a Reconcile.
 
 Reason at the highest unresolved altitude:
 
-1. Purpose — why this matters
-2. Outcome and value — what changes, for whom, and why it is worth creating
-3. Necessary conditions — Gate 2 boundary
+1. Purpose: why this matters
+2. Outcome and value: what changes, for whom, and why it is worth creating
+3. Necessary conditions: Gate 2 boundary
 4. Mechanisms and capabilities
 5. Interventions
 6. Tasks and artifacts
@@ -81,7 +81,7 @@ Reason at the highest unresolved altitude:
 
 Do not descend because the user mentioned a solution. Ask what outcome the proposed solution should cause.
 
-Allow temporary descent into “how” only to test Gate 1. Before descending:
+Allow temporary descent into "how" only to test Gate 1. Before descending:
 
 - label the content **Exploring** or **Hypothesizing**;
 - state what uncertainty about intent the probe will test;
@@ -130,13 +130,13 @@ Separate:
 - assumption from known fact;
 - unknown from a decision deferred without consequence.
 
-If a proposed “goal” is a capability, plan, or artifact, ask what change it is meant to cause.
+If a proposed "goal" is a capability, plan, or artifact, ask what change it is meant to cause.
 
 ### 3. Challenge
 
 Test the emerging model without taking ownership of the human's value judgment.
 
-- Ask recursive “why” questions until another level adds no useful governing value.
+- Ask recursive "why" questions until another level adds no useful governing value.
 - Look for a goal that is actually a means.
 - Test who benefits, who bears costs, and whose behavior must change.
 - Surface contradictions among outcome, success, boundaries, and constraints.
@@ -148,7 +148,7 @@ Keep challenges in **Exploring** or **Hypothesizing** until reconciled.
 
 ### 4. Compress
 
-Periodically say, in substance, “The way I currently understand this is…” and present:
+Periodically say, in substance, "The way I currently understand this is…" and present:
 
 - three to five concepts the human can hold in mind;
 - one short relationship or causal chain;
@@ -197,13 +197,13 @@ If the agent would need to invent a consequential answer, continue Gate 1.
 
 Draft the Governing Intent using `assets/governing-intent-template.md`. Keep the accepted model compact; link supporting context rather than embedding the whole discovery conversation.
 
-Once accepted, it belongs at the project's conventional intent path — `intent.md` at the repository root, or `docs/intent.md` where the project already uses that alternate. Put it where the project's existing intent artifact already lives rather than introducing a second location. If that file already holds a North Star, add the Governing Intent alongside it; the two coexist, because a North Star governs whether an effort belongs to the project at all and a Governing Intent governs a specific effort within it. Committing the artifact is what gives it a version, so say which commit records the accepted version.
+Once accepted, it belongs at the project's conventional intent path: `intent.md` at the repository root, or `docs/intent.md` where the project already uses that alternate. Put it where the project's existing intent artifact already lives rather than introducing a second location. If that file already holds a North Star, add the Governing Intent alongside it; the two coexist, because a North Star governs whether an effort belongs to the project at all and a Governing Intent governs a specific effort within it. Committing the artifact is what gives it a version, so say which commit records the accepted version.
 
 Present the complete draft and state that all unaccepted mechanisms remain Exploring or Hypothesizing. Incorporate corrections until the human and AI can represent essentially the same model.
 
 Request explicit Human Acceptance using this test:
 
-> **Human Acceptance:** “Yes. This represents what I am trying to achieve and what I value.”
+> **Human Acceptance:** "Yes. This represents what I am trying to achieve and what I value."
 
 Do not infer acceptance. Record the human's actual statement or mark it **pending**.
 
@@ -211,7 +211,7 @@ Do not infer acceptance. Record the human's actual statement or mark it **pendin
 
 Independently evaluate AI Readiness:
 
-> **AI Readiness:** “Yes. I have sufficient context to reason and act against this intent without filling consequential gaps with assumptions.”
+> **AI Readiness:** "Yes. I have sufficient context to reason and act against this intent without filling consequential gaps with assumptions."
 
 Withhold readiness and explain the gap when any consequential ambiguity, contradiction, missing boundary, or blocking unknown would require invention.
 
@@ -246,7 +246,7 @@ Trigger reconciliation when evidence or downstream work suggests that purpose, o
 7. Re-run both Human Acceptance and AI Readiness. Never carry acceptance forward automatically.
 8. After dual acceptance, mark the prior version superseded and propagate the new version through handoffs and trace links.
 
-Treat any semantic change as requiring dual re-acceptance. Record even editorial corrections; do not let “cleanup” hide a change in meaning.
+Treat any semantic change as requiring dual re-acceptance. Record even editorial corrections; do not let "cleanup" hide a change in meaning.
 
 ## Handoff-check workflow
 
