@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent Alignment"
+  short_description: "Align human intent and AI readiness before planning or execution"
+  default_prompt: "Use intent alignment for this. Establish or validate the Governing Intent before any planning or execution, infer the mode from context, and find the project's existing intent artifact yourself before asking me for a path or version."

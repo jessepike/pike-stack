@@ -1,0 +1,110 @@
+{
+  "$schema": "https://design-tokens.org/schema/1.0",
+  "name": "Attention-First UI/UX Base Tokens (80% Portable Core) - light theme only",
+  "version": "1.1.0",
+  "philosophy": {
+    "split": "80% consistent cognitive-ergonomic base / 20% domain-and-audience-specific expression",
+    "principles": [
+      "Clean Arrival: zero pre-expanded walls of detail",
+      "Spotlight-and-Dim: unselected siblings recede to 0.38 opacity when one step is focused",
+      "Three-Level Progressive Disclosure: Calm Canvas -> Inline Reveal -> Slide-Over Drawer",
+      "Role-Based Apertures with Clean Vocabulary: Executive | Architect | Operator | Developer - never leak build/test/authoring jargon into executive views",
+      "Bespoke Visual Metaphor: craft an abstract or domain-native hero emblem unique to the subject; never recycle another app's metaphor",
+      "Epistemic Honesty Chrome: whisper-quiet provenance, scope, and verification boundaries tailored to the active aperture"
+    ]
+  },
+  "base_80_pct": {
+    "layout": {
+      "shell_max_width": "1120px",
+      "reading_measure_max": "72ch",
+      "topbar_height": "56px",
+      "drawer_width": "min(760px, 92vw)",
+      "radius_hero": "18px",
+      "radius_card": "14px",
+      "radius_control": "10px",
+      "radius_pill": "999px"
+    },
+    "typography": {
+      "font_display_sans": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif",
+      "font_editorial_serif_optional": "'Charter', 'New York', ui-serif, Georgia, serif",
+      "font_ui_sans": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+      "font_mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+      "hero_h1": "clamp(26px, 3vw, 34px)",
+      "section_h2": "clamp(20px, 2.2vw, 25px)",
+      "body_ui": "14px",
+      "body_reading": "16.5px",
+      "eyebrow": "11px"
+    },
+    "surfaces_light": {
+      "bg": "#ffffff",
+      "surface": "#f7faff",
+      "surface_2": "#f1f5f9",
+      "card": "#ffffff",
+      "ink": "#0f172a",
+      "ink_soft": "#334155",
+      "ink_muted": "#64748b",
+      "line": "#e2e8f0",
+      "line_soft": "#eef2f7",
+      "grid_dot": "rgba(15, 23, 42, 0.045)"
+    },
+    "semantic_status": {
+      "verified_ok": "#047857",
+      "verified_ok_soft": "#ecfdf5",
+      "verified_ok_border": "#a7f3d0",
+      "caution_amber": "#b45309",
+      "caution_amber_soft": "#fffbeb",
+      "caution_amber_border": "#fde68a",
+      "alert_danger": "#b91c1c",
+      "alert_danger_soft": "#fef2f2",
+      "alert_danger_border": "#fecaca"
+    },
+    "interaction": {
+      "spotlight_dim_opacity": 0.38,
+      "spotlight_dim_scale": 0.985,
+      "spotlight_focus_lift": "-3px",
+      "transition_fast": "0.16s ease",
+      "transition_panel": "0.24s cubic-bezier(0.22, 1, 0.36, 1)",
+      "shadow_card": "0 2px 10px rgba(15, 23, 42, 0.04)",
+      "shadow_focus": "0 14px 34px -12px rgba(15, 23, 42, 0.16)"
+    }
+  },
+  "domain_20_pct_presets": {
+    "decision_workbench": {
+      "accent": "#1d4ed8",
+      "accent_hover": "#1e40af",
+      "accent_soft": "#eff6ff",
+      "accent_border": "#bfdbfe",
+      "hero_gradient": "linear-gradient(135deg, #f8fbff 0%, #eef5ff 55%, #f5f9ff 100%)",
+      "apertures": [
+        "Executive",
+        "Architect"
+      ]
+    },
+    "executive_talk": {
+      "accent": "#0284c7",
+      "accent_hover": "#0369a1",
+      "accent_soft": "rgba(2, 132, 199, 0.09)",
+      "accent_border": "rgba(2, 132, 199, 0.4)",
+      "hero_gradient": "linear-gradient(135deg, #f6f8fb 0%, #edf6fb 100%)",
+      "apertures": [
+        "Overview",
+        "Technical"
+      ]
+    },
+    "operating_model": {
+      "accent": "#172554",
+      "accent_hover": "#0f1c3f",
+      "accent_signal": "#1d4ed8",
+      "accent_soft": "#eef4fc",
+      "accent_border": "#c7d7ef",
+      "accent_warn": "#b45309",
+      "hero_gradient": "linear-gradient(135deg, #f8fafc 0%, #eef4fc 58%, #f4f7fb 100%)",
+      "apertures": [
+        "Executive",
+        "Architect",
+        "Operator",
+        "Developer"
+      ]
+    }
+  }
+}
